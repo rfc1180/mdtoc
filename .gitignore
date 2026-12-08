@@ -1,0 +1,4 @@
+mdtoc
+*.exe
+dist/
+coverage.out
